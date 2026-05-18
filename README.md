@@ -1,1 +1,2 @@
-# Bahr - Regional Water Budget Simulator & Decision Support System
+# Bahr - Regional Water Budget Simulator
+Python/MODFLOW/SWAT+ scenario builder for the region.
